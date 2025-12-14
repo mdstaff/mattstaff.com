@@ -1,0 +1,19 @@
+{
+  "name": "mattstaff.com",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22.17.1",
+    "pnpm": ">=9.15.0"
+  },
+  "scripts": {
+    "dev:landing": "pnpm --filter landing dev",
+    "dev:blog": "pnpm --filter blog dev",
+    "dev:consulting": "pnpm --filter consulting dev",
+    "build:all": "pnpm --parallel --filter './apps/*' build",
+    "build:landing": "pnpm --filter landing build",
+    "build:blog": "pnpm --filter blog build",
+    "build:consulting": "pnpm --filter consulting build"
+  }
+}
